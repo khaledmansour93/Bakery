@@ -1,0 +1,417 @@
+/* #region shared section */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Alegreya Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+p {
+  line-height: 1.86;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Alegreya", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  line-height: 1.38;
+}
+
+.container {
+  width: 90%;
+  margin-inline: auto;
+}
+
+.float-left {
+  float: left;
+}
+
+.inline-block {
+  display: inline-block;
+}
+
+.w-50 {
+  width: 50%;
+}
+
+.fs-18 {
+  font-size: 18px;
+}
+
+.no-bullets {
+  list-style: none;
+}
+
+.txt-white {
+  color: #fff;
+}
+
+.no-txt-decoration {
+  text-decoration: none;
+}
+
+.clear-fix {
+  clear: both;
+}
+
+.txt-center {
+  text-align: center;
+}
+
+.fs-22 {
+  font-size: 22px;
+}
+
+.txt-white-light {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.mb-18 {
+  margin-bottom: 18px;
+}
+
+.mb-20 {
+  margin-bottom: 20px;
+}
+
+.mt-30 {
+  margin-top: 30px;
+}
+
+.align-middle {
+  vertical-align: middle;
+}
+
+.pr-15 {
+  padding-right: 15px;
+}
+
+.p-inline-15 {
+  padding-inline: 15px;
+}
+
+.w-100 {
+  width: 100%;
+}
+
+.w-content-wrapper {
+  width: 49%;
+}
+
+.pl-15 {
+  padding-left: 15px;
+}
+
+.p-content {
+  padding: 20px 15px 0;
+}
+
+.fs-32 {
+  font-size: 32px;
+}
+
+.header-txt-color {
+  color: #303030;
+}
+
+.mb-25 {
+  margin-bottom: 25px;
+}
+
+.fs-17 {
+  font-size: 17px;
+}
+
+.content-txt-color {
+  color: #686868;
+}
+
+.border-radius-50 {
+  border-radius: 50%;
+}
+
+.mr-10 {
+  margin-right: 10px;
+}
+
+.bg-light {
+  background-color: #f8f8f8;
+}
+
+.mb-30 {
+  margin-bottom: 30px;
+}
+
+.w-25 {
+  width: 25%;
+}
+/* #endregion */
+
+/* #region home section */
+div.home {
+  background-image: url("../images/drew-coffman-1872.jpg");
+  background-size: cover;
+  height: 800px;
+  /* background-size: 100% 100%; */
+  /* height: 100vh; */
+  background-position: center;
+}
+
+div.home div.home-layer {
+  background-color: rgba(0, 0, 0, 0.2);
+  height: 100%;
+  overflow: auto;
+}
+
+div.home div.navbar {
+  padding-block: 20px;
+}
+
+div.home div.navbar-links {
+  float: right;
+  margin-top: 12px;
+  opacity: 0.99;
+}
+
+div.home div.navbar-links ul li {
+  margin-inline: 14px;
+}
+
+div.home div.navbar-links ul li a {
+  font-family: "Alegreya", serif;
+}
+
+div.home div.home-content {
+  margin-top: 168px;
+  width: 700px;
+  margin-inline: auto;
+}
+
+div.home div.home-content p.welcome {
+  margin-bottom: 5px;
+}
+
+div.home div.home-content h1 {
+  font-size: 76px;
+  line-height: 1.2;
+}
+
+div.home div.home-content p.description {
+  font-size: 24px;
+  margin-top: 10px;
+}
+
+div.home div.home-content div.btns a button {
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 15px 28px;
+  border: 2px solid transparent;
+  border-radius: 4px;
+}
+
+div.home div.home-content div.btns a.learn-more-btn {
+  margin-right: 8px;
+}
+
+div.home div.home-content div.btns a button.learn-more {
+  background-color: #8e7754;
+}
+
+div.home div.home-content div.btns a button.contact-us {
+  background-color: transparent;
+  border-color: white;
+}
+/* #endregion */
+
+/* #region who we are section */
+div.who-we-are {
+  padding-block: 90px 60px;
+}
+
+div.who-we-are div.w-content-wrapper ul {
+  margin-bottom: 35px;
+}
+
+div.who-we-are div.w-content-wrapper ul li {
+  margin-bottom: 17px;
+}
+
+div.who-we-are div.w-content-wrapper ul li div.icon {
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+}
+/* #endregion */
+
+/* #region our location section */
+div.our-location {
+  padding-block: 90px;
+}
+/* #endregion */
+
+/* #region our baking section */
+div.our-baking {
+  padding-block: 70px 50px;
+}
+
+div.our-baking div.container div.our-baking-content h3 {
+  font-size: 30px;
+}
+
+div.our-baking div.container div.our-baking-content p.description {
+  color: #888;
+  margin-block: 17px 60px;
+}
+
+div.our-baking div.container div.our-baking-content div.item {
+  width: calc(100% / 3);
+}
+
+div.our-baking div.container div.our-baking-content div.item h4 {
+  margin-bottom: 15px;
+}
+/* #endregion */
+
+/* #region contact information section */
+div.contact-info {
+  padding-block: 85px;
+}
+
+div.contact-info div.content-wrapper div.content ul li div.icon {
+  width: 36px;
+  height: 36px;
+  background-color: #8e7754;
+}
+
+div.contact-info div.content-wrapper div.content ul li p {
+  margin-top: 3px;
+}
+/* #endregion */
+
+/* #region footer section */
+div.footer {
+  background-color: #353330;
+}
+
+div.footer div.footer-top {
+  background-color: #403d38;
+  padding-block: 60px 52px;
+}
+
+div.footer div.footer-top div.container {
+  background-image: url("../images/contact-details-map.png");
+  background-repeat: no-repeat;
+  background-position: right center;
+}
+
+div.footer div.footer-top div.item {
+  padding-inline: 16px;
+}
+
+div.footer div.footer-top div.item p {
+  color: #969696;
+}
+
+div.footer div.footer-top div.item ul li {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  padding-bottom: 7px;
+  margin-bottom: 6px;
+}
+
+div.footer div.footer-top div.item ul li:last-child {
+  border-bottom: 0;
+}
+
+div.footer div.footer-top div.item ul li div.icon {
+  width: 16px;
+  height: 16px;
+}
+
+div.footer div.footer-top div.item.contact-details ul li {
+  padding-bottom: 12px;
+  margin-bottom: 12px;
+}
+
+div.footer div.footer-top div.item.contact-details ul li:last-child {
+  margin-bottom: 0;
+}
+
+div.footer div.footer-top div.item.contact-details ul li div.align-icon-super {
+  vertical-align: super;
+}
+
+div.footer div.footer-top div.item.contact-details ul li div.icon {
+  width: 30px;
+  height: 30px;
+}
+
+div.footer div.footer-top div.item.contact-details ul li div.description {
+  width: 87%;
+}
+
+div.footer
+  div.footer-top
+  div.item.contact-details
+  ul
+  li
+  div.description.align-sub {
+  vertical-align: sub;
+}
+
+div.footer div.footer-top div.item.contact-details ul li div.description a {
+  color: #a9a9a9;
+}
+
+div.footer div.footer-bottom {
+  padding-block: 50px 40px;
+}
+
+div.footer div.footer-bottom div.footer-bottom-content div.photo {
+  margin-block: 10px 25px;
+}
+
+div.footer div.footer-bottom div.footer-bottom-content p {
+  font-size: 15px;
+  color: #777;
+}
+
+div.footer div.footer-bottom div.footer-bottom-content div.social-media {
+  margin-top: 23px;
+}
+
+div.footer div.footer-bottom div.footer-bottom-content div.social-media ul li {
+  margin-right: 5px;
+}
+
+div.footer
+  div.footer-bottom
+  div.footer-bottom-content
+  div.social-media
+  ul
+  li:last-child {
+  margin-right: 0;
+}
+
+div.footer
+  div.footer-bottom
+  div.footer-bottom-content
+  div.social-media
+  ul
+  li
+  a
+  div.icon {
+  width: 40px;
+  height: 40px;
+  border: 1px solid transparent;
+  background-color: #484540;
+}
+/* #endregion */
